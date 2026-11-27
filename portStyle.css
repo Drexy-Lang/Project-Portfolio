@@ -1,4 +1,111 @@
-    body {
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #101B2D;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
+
+/* Reusable container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Header */
+header {
+    background-color: #09090B;
+    padding: 15px 5%;
+}
+
+header ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* Hero */
+.hero {
+    background-color: #101B2D;
+    padding: 50px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+}
+
+.profile-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+}
+
+/* About */
+.about-header {
+    background-color: #09090B;
+    padding: 10px 5%;
+}
+
+.about-content {
+    background-color: #21152E;
+    padding: 40px 0;
+}
+
+.about-content p,
+.about-content section,
+.about-content nav {
+    margin-bottom: 25px;
+}
+
+/* Projects */
+.project-header {
+    background-color: #09090B;
+    padding: 10px 5%;
+}
+a{
+    color: #0342ff;
+    text-decoration: underline;
+}
+.projects {
+    background-color: #101B2D;
+    padding: 40px 5%;
+}
+
+/* Footer */
+.footer {
+    background-color: #09090B;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .profile-image {
+        max-width: 300px;
+    }
+}    body {
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
